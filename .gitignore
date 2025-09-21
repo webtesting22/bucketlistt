@@ -13,14 +13,11 @@ build/
 out/
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -118,3 +115,7 @@ temp/
 *.temp
 package-lock.json
 schema.sql
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
